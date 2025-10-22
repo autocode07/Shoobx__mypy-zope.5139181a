@@ -1,0 +1,15 @@
+ve
+.mypy_cache
+.pytest_cache
+.coverage
+__pycache__
+build
+dist
+*.egg-info
+tags
+.tags
+*.sublime*
+*.swp
+tmp
+reports
+htmlcov
